@@ -1,0 +1,58 @@
+# JavaScript / Vite
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Python environments and caches
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Nuitka / packaged Python core
+*.build/
+*.dist/
+*.onefile-build/
+src-tauri/binaries/*
+!src-tauri/binaries/.gitkeep
+
+# Rust / Tauri generated artifacts
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Local credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.local
+data/device.json
+
+# Generated projects, media processing outputs, and test runs
+test_runs*/
+output/
+outputs/
+projects/
+
+# Runtime logs, temporary files, and local screenshots
+*.log
+*.tmp
+*.temp
+*.bak
+ui-*.png
+screenshots/
+
+# Local tooling and operating-system files
+.claude/
+.codex/
+.DS_Store
+Thumbs.db
+Desktop.ini

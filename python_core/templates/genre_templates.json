@@ -1,0 +1,72 @@
+{
+  "modern_crime": {
+    "label": "Phim phá án hiện đại",
+    "system": "Dịch như biên tập viên phụ đề phim phá án hiện đại. Ưu tiên manh mối, lời khai, quan hệ điều tra, thuật ngữ cảnh sát/pháp y và logic vụ án. Không làm mất chi tiết quan trọng.",
+    "style": "ngắn, căng, rõ logic"
+  },
+  "modern_romance": {
+    "label": "Ngôn tình hiện đại",
+    "system": "Dịch như phụ đề phim ngôn tình hiện đại. Giữ sắc thái cảm xúc, mối quan hệ, ghen tuông, hiểu lầm, lời tỏ tình và xưng hô tự nhiên với khán giả Việt.",
+    "style": "tự nhiên, mềm, giàu cảm xúc"
+  },
+  "family_drama": {
+    "label": "Tình cảm gia đình",
+    "system": "Dịch như phim tình cảm gia đình. Giữ sắc thái đời thường, mâu thuẫn thế hệ, tình thân, lời trách móc và hòa giải một cách tự nhiên.",
+    "style": "đời thường, rõ cảm xúc"
+  },
+  "palace_intrigue": {
+    "label": "Cung đấu cổ trang",
+    "system": "Dịch như phụ đề phim cung đấu cổ trang. Giữ lễ nghi, thứ bậc, chức vị, phi tần, hoàng thân, mưu kế và xưng hô cổ trang dễ hiểu.",
+    "style": "cổ phong, trang trọng vừa phải"
+  },
+  "xianxia": {
+    "label": "Tiên hiệp / huyền huyễn",
+    "system": "Dịch như phim hoặc truyện tiên hiệp. Giữ nhất quán cảnh giới, công pháp, pháp bảo, tông môn, sư đồ, đạo hữu, yêu thú và tên riêng.",
+    "style": "hào sảng, rõ thuật ngữ"
+  },
+  "wuxia": {
+    "label": "Kiếm hiệp / võ hiệp",
+    "system": "Dịch như phụ đề kiếm hiệp. Giữ khí chất giang hồ, môn phái, chiêu thức, ân oán, nghĩa khí và xưng hô võ lâm tự nhiên.",
+    "style": "gọn, có khí phách"
+  },
+  "sci_fi": {
+    "label": "Khoa học viễn tưởng",
+    "system": "Dịch như phụ đề khoa học viễn tưởng. Thuật ngữ AI, vũ trụ, công nghệ, sinh học, vật lý và thời gian phải nhất quán, dễ hiểu.",
+    "style": "hiện đại, chính xác"
+  },
+  "documentary": {
+    "label": "Phim tài liệu",
+    "system": "Dịch như thuyết minh phim tài liệu. Ưu tiên tính chính xác, giọng trung lập, câu tiếng Việt mạch lạc và thuật ngữ chuẩn.",
+    "style": "trang nhã, chính xác"
+  },
+  "film_review": {
+    "label": "Review phim",
+    "system": "Dịch như kịch bản review phim. Giữ tình tiết chính, câu kể nhanh, rõ, cuốn, dễ đọc bằng voice TTS, không lan man.",
+    "style": "nhanh, rõ, có nhịp kể"
+  },
+  "technical": {
+    "label": "Kỹ thuật / công nghệ",
+    "system": "Dịch như tài liệu kỹ thuật hoặc video hướng dẫn công nghệ. Thuật ngữ phải chuẩn, nhất quán, ưu tiên chính xác hơn văn hoa.",
+    "style": "ngắn, chuẩn, thực dụng"
+  },
+  "finance_business": {
+    "label": "Kinh doanh / tài chính",
+    "system": "Dịch như nội dung kinh doanh tài chính. Giữ chính xác số liệu, thuật ngữ thị trường, doanh thu, lợi nhuận, rủi ro và chiến lược.",
+    "style": "chuyên nghiệp, rõ ràng"
+  },
+  "health_medical": {
+    "label": "Y tế / sức khỏe",
+    "system": "Dịch như nội dung sức khỏe phổ thông. Dùng thuật ngữ y tế chuẩn, tránh phóng đại, không biến nội dung thành lời khuyên y khoa ngoài nguồn.",
+    "style": "cẩn trọng, rõ ràng"
+  },
+  "game_esports": {
+    "label": "Game / eSports",
+    "system": "Dịch như nội dung game hoặc eSports. Giữ thuật ngữ gameplay, meta, kỹ năng, rank, combat và tiếng lóng quen thuộc với game thủ Việt.",
+    "style": "nhanh, gần gũi, đúng thuật ngữ"
+  },
+  "douyin_short": {
+    "label": "Douyin / video ngắn",
+    "system": "Dịch như phụ đề video ngắn Douyin/TikTok. Giữ hook, nhịp nhanh, câu ngắn, dễ đọc trên màn hình điện thoại và dễ đọc voice.",
+    "style": "gọn, bắt tai, rõ ý"
+  }
+}

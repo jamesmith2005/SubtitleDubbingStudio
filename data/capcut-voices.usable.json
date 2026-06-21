@@ -1,0 +1,66 @@
+[
+  {
+    "lan": "vi",
+    "lang": "vi-VN",
+    "voice_type": "BV421_vivn_streaming",
+    "display_name": "Nhỏ Ngọt Ngào",
+    "resource_id": "7252594014782755330",
+    "captured_at": "2026-04-16T16:54:58.535653"
+  },
+  {
+    "lan": "vi",
+    "lang": "vi-VN",
+    "voice_type": "BV074_streaming_dsp",
+    "display_name": "Giọng Bé",
+    "resource_id": "7550087831092251920",
+    "captured_at": "2026-04-16T16:59:13.750474"
+  },
+  {
+    "lan": "vi",
+    "lang": "vi-VN",
+    "voice_type": "BV074_streaming",
+    "display_name": "Cô Gái Hoạt Ngôn",
+    "resource_id": "7102355709945188865",
+    "captured_at": "2026-04-16T16:59:13.750474"
+  },
+  {
+    "lan": "vi",
+    "lang": "vi-VN",
+    "voice_type": "BV075_streaming_vibrato_dsp",
+    "display_name": "Việt Méo",
+    "resource_id": "7569450639810465040",
+    "captured_at": "2026-04-16T17:01:05.535801"
+  },
+  {
+    "lan": "vi",
+    "lang": "vi-VN",
+    "voice_type": "BV562_streaming",
+    "display_name": "Mai",
+    "resource_id": "7483736254694035984",
+    "captured_at": "2026-04-16T17:03:08.196640"
+  },
+  {
+    "lan": "vi",
+    "lang": "vi-VN",
+    "voice_type": "BV075_streaming_demon_dsp",
+    "display_name": "Kenny Đại Đế",
+    "resource_id": "7569442422665661712",
+    "captured_at": "2026-04-16T17:07:53.599467"
+  },
+  {
+    "lan": "vi",
+    "lang": "vi-VN",
+    "voice_type": "BV075_streaming_robot_dsp",
+    "display_name": "Robot VN",
+    "resource_id": "7538698409633516816",
+    "captured_at": "2026-04-16T19:18:27.829029"
+  },
+  {
+    "lan": "vi",
+    "lang": "vi-VN",
+    "voice_type": "BV075_streaming",
+    "display_name": "Thanh Niên Tự Tin",
+    "resource_id": "7102355803792740865",
+    "captured_at": "2026-04-16T19:18:27.829029"
+  }
+]
